@@ -1,4 +1,4 @@
-Personligt projekt for at cirkumnavigere r8Dios ret dårlige app-oplevelse. 
-Hvis du benytter denne side, så kast en skilling i deres retning eftersom disse podcasts er for betalende lyttere.
+Privat projekt for at cirkumnavigere r8Dios ret dårlige app-oplevelse. 
 
-22/03 16:29 Jeg beklager eventuelle gener ved seneste Push! Der er foretaget ændringer i RSS for at inkludere hvert afsnits GUID, for at undgå at r8Dios små ændringer i titler, beskrivelser eller links giver dubletter i det nuværende system. Men denne ændring (tilføjelse af GUID) forårsager at de fleste afspillere ser gamle afsnit *uden* GUID og fremtidens afsnit *med* GUID som forskellige, trods de er præcis samme afsnit. Fremover vil dette ikke være et problem, da GUID er rettesnoren for et afsnit; ikke dets andet metadata. 
+Hvis du benytter denne side, så kast en skilling i deres retning eftersom disse podcasts er for betalende lyttere. 
+Du er vel en rigtig venneven, ikk'?
